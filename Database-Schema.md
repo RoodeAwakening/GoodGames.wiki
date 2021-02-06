@@ -1,1 +1,1 @@
-![GoodGames Database Schema](https://github.com/RoodeAwakening/GoodGames/blob/main/images/goodgames-database-schema.png)
+![GoodGames Database Schema](https://github.com/RoodeAwakening/GoodGames/blob/main/public/images/goodgames-database-schema.png)
