@@ -1,6 +1,6 @@
 ## Welcome to the GoodGames wiki!
 
-# View the project docs:
+### View the project docs:
 
 * [User Stories](https://github.com/RoodeAwakening/GoodGames/wiki/User-Stories)
 * [MVP Feature List](https://github.com/RoodeAwakening/GoodGames/wiki/MVP-Feature-List)
